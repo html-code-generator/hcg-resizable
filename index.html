@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hcg-resizable demo</title>
+<link rel="stylesheet" href="hcg-resizable.css">
+<style>
+  body { font-family: system-ui, Arial, sans-serif; margin: 24px; color: #222; }
+  h1 { font-size: 20px; }
+  h2 { font-size: 15px; margin-top: 28px; }
+  .box {
+    width: 140px; height: 90px; border-radius: 8px;
+    background: #4f7cff; color: #fff; display: flex;
+    align-items: center; justify-content: center; font-size: 13px;
+  }
+  .area {
+    position: relative; height: 240px; margin-top: 8px;
+    border: 2px dashed #bbb; border-radius: 8px; overflow: hidden;
+  }
+  .area .box { position: absolute; top: 16px; left: 16px; }
+</style>
+</head>
+<body>
+
+<h1>hcg-resizable</h1>
+<p style="font-size:13px;">
+  <a href="https://www.html-code-generator.com/javascript/resizable-library">Documentation &amp; full demo</a>
+</p>
+
+<h2>1. All handles</h2>
+<div id="box-all" class="box">all handles</div>
+
+<h2>2. Corner only (se)</h2>
+<div id="box-corner" class="box" style="background:#2bb673">corner</div>
+
+<h2>3. Aspect ratio locked</h2>
+<div id="box-aspect" class="box" style="background:#9b51e0">aspect</div>
+
+<h2>4. Containment inside dashed area</h2>
+<div class="area">
+  <div id="box-bounded" class="box" style="background:#ff7c4f">contained</div>
+</div>
+
+<h2>5. Data attributes</h2>
+<div
+  class="box"
+  style="background:#0b7285"
+  data-hcg-resizable
+  data-hcg-handles="se"
+  data-hcg-min-width="80"
+  data-hcg-min-height="60"
+  data-hcg-max-width="200"
+  data-hcg-max-height="160"
+>data attrs</div>
+
+<script src="hcg-resizable.js"></script>
+<script>
+  HcgResizable("#box-all");
+
+  HcgResizable("#box-corner", { handles: ["se"] });
+
+  HcgResizable("#box-aspect", { aspectRatio: true });
+
+  HcgResizable("#box-bounded", { containment: "parent" });
+
+  HcgResizable.init();
+</script>
+</body>
+</html>

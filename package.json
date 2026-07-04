@@ -1,0 +1,35 @@
+{
+  "name": "hcg-resizable",
+  "version": "1.0.0",
+  "description": "Lightweight dependency-free vanilla JavaScript library to make elements resizable, with 8 edge and corner handles, min/max sizing, aspect-ratio locking, containment, data attributes, and touch/pen support via Pointer Events.",
+  "main": "hcg-resizable.js",
+  "style": "hcg-resizable.css",
+  "files": [
+    "hcg-resizable.js",
+    "hcg-resizable.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "resizable",
+    "resize",
+    "resize-handle",
+    "aspect-ratio",
+    "containment",
+    "pointer-events",
+    "vanilla-js",
+    "javascript",
+    "no-dependencies",
+    "ui-component"
+  ],
+  "homepage": "https://www.html-code-generator.com/javascript/resizable-library",
+  "bugs": {
+    "url": "https://github.com/html-code-generator/hcg-resizable/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/html-code-generator/hcg-resizable.git"
+  },
+  "license": "MIT",
+  "author": "HTML Code Generator (https://www.html-code-generator.com/)"
+}
